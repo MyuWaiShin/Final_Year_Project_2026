@@ -58,6 +58,7 @@ Tested on real hardware:
 | [`UR10/`](UR10/) | Early hardware experiments: gripper control, slip detection, safety guard |
 | [`Pick_Target/`](Pick_Target/) | Early pick experiments: ArUco picking and pose estimation |
 | [`CLIP_post_grab/`](CLIP_post_grab/) | Explored a CLIP linear probe for grasp verification (compared against YOLO) |
+| [`docs/`](docs/) | [Environment setup guide](docs/setup/SETUP.md), project presentations and the scripts that generate them |
 
 ## Running it
 

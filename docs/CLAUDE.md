@@ -25,7 +25,7 @@ pip install -r "Object Detection Pipeline/requirements_dataprep.txt"
 pip install -r "Object Detection Pipeline/requirements_annotation.txt"
 ```
 
-See `SETUP.md` for the full environment setup sequence and troubleshooting table.
+See `docs/setup/SETUP.md` for the full environment setup sequence and troubleshooting table.
 
 ## Common Commands
 
@@ -145,7 +145,7 @@ Runs in **DEBUG** mode (prompts before each stage) or **AUTONOMOUS** mode. Each 
 | `Train/data.yaml` | Dataset config — edit `path` for different machines |
 | `full_pipeline/calibration/T_cam2flange.npy` | Hand-eye calibration result |
 | `Perception/safe_limits.json` | Workspace safety boundaries |
-| `SETUP.md` | Full setup guide with troubleshooting |
+| `docs/setup/SETUP.md` | Full setup guide with troubleshooting |
 
 ## Notes
 
